@@ -1,6 +1,6 @@
 const input = document.getElementById("input")
 const btn = document.getElementById("btn")
-const list = document.getElemenntById("list")
+const list = document.getElementById("list")
 
 btn.addEventListener("click", function () {
     const li = document.createElement("li")
